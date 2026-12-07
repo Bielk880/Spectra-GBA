@@ -41,47 +41,6 @@
   <img src="banner.png" width="98%">
 </p>
 
-## Feito com
-
-
-
-![Kotlin](https://img.shields.io/badge/Kotlin-73.5%25-A97BFF?style=for-the-badge)
-
-
-
-
-![C](https://img.shields.io/badge/C-6.6%25-555555?style=for-the-badge)
-
-
-
-
-![XML](https://img.shields.io/badge/XML-6.6%25-2f81c8?style=for-the-badge)
-
-
-
-
-![C++](https://img.shields.io/badge/C%2B%2B-6.1%25-f34b7d?style=for-the-badge)
-
-
-
-
-![Java](https://img.shields.io/badge/Java-6.0%25-b07219?style=for-the-badge)
-
-
-
-
-![YAML](https://img.shields.io/badge/YAML-0.6%25-cb171e?style=for-the-badge)
-
-
-
-
-![CMake](https://img.shields.io/badge/CMake-0.5%25-DA3434?style=for-the-badge)
-
-
-
-Porcentagem do código do Spectra, sem contar o mGBA e o rcheevos.
-## Sobre o projeto
-
 O Spectra GBA nasceu da vontade de ter um emulador simples de usar, com visual caprichado e as funções que realmente fazem falta no dia a dia. Por baixo, ele usa o mGBA, um dos núcleos de emulação mais precisos que existem.
 
 ## Funções
