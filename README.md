@@ -26,6 +26,9 @@
   <img src="https://img.shields.io/github/downloads/Bielk880/Spectra-GBA/total?label=downloads&color=ec4899">
 </p>
 
+## Sobre o projeto 
+O Spectra GBA nasceu da vontade de ter um emulador simples de usar, com visual caprichado e as funções que realmente fazem falta no dia a dia. Por baixo, ele usa o mGBA, um dos núcleos de emulação mais precisos que existem.
+
 ---
 
 ## Capturas de tela
@@ -40,8 +43,6 @@
 <p align="center">
   <img src="banner.png" width="98%">
 </p>
-
-O Spectra GBA nasceu da vontade de ter um emulador simples de usar, com visual caprichado e as funções que realmente fazem falta no dia a dia. Por baixo, ele usa o mGBA, um dos núcleos de emulação mais precisos que existem.
 
 ## Funções
 
