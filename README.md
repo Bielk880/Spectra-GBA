@@ -2,7 +2,9 @@
   <img src="logo.png" width="120" alt="Spectra GBA">
 </p>
 
-<h1 align="center">Spectra GBA</h1>
+<p align="center">
+  <img src="titulo.png" width="420" alt="Spectra GBA">
+</p>
 
 <p align="center">
   Emulador de Game Boy Advance para Android, feito para jogar no celular com conforto.
@@ -42,6 +44,12 @@ O Spectra GBA nasceu da vontade de ter um emulador simples de usar, com visual c
 
 <p align="center">
   <img src="banner.png" width="98%">
+</p>
+
+## Feito com
+
+<p align="center">
+  <img src="https://github.com/Bielk880/Spectra-GBA/raw/main/linguagens.svg" alt="Linguagens usadas no Spectra GBA" width="720">
 </p>
 
 ## Funções
