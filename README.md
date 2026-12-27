@@ -23,12 +23,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/v/release/Bielk880/Spectra-GBA?label=vers%C3%A3o&color=8b5cf6">
-  <img src="https://img.shields.io/badge/Android-7.0%2B-22d3ee">
-  <img src="https://img.shields.io/github/downloads/Bielk880/Spectra-GBA/total?label=downloads&color=ec4899">
+  <img src="https://img.shields.io/github/v/release/Bielk880/Spectra-GBA?label=vers%C3%A3o&color=8b5cf6" alt="Versão atual">
+  <img src="https://img.shields.io/badge/Android-7.0%2B-22d3ee" alt="Android 7.0 ou superior">
+  <img src="https://img.shields.io/github/downloads/Bielk880/Spectra-GBA/total?label=downloads&color=ec4899" alt="Downloads">
 </p>
 
-## Sobre o projeto 
+## Sobre o projeto
+
 O Spectra GBA nasceu da vontade de ter um emulador simples de usar, com visual caprichado e as funções que realmente fazem falta no dia a dia. Por baixo, ele usa o mGBA, um dos núcleos de emulação mais precisos que existem.
 
 ---
@@ -36,14 +37,14 @@ O Spectra GBA nasceu da vontade de ter um emulador simples de usar, com visual c
 ## Capturas de tela
 
 <p align="center">
-  <img src="print1.png" width="24%">
-  <img src="print2.png" width="24%">
-  <img src="print3.png" width="24%">
-  <img src="print4.png" width="24%">
+  <img src="print1.png" width="24%" alt="Captura de tela do Spectra GBA">
+  <img src="print2.png" width="24%" alt="Captura de tela do Spectra GBA">
+  <img src="print3.png" width="24%" alt="Captura de tela do Spectra GBA">
+  <img src="print4.png" width="24%" alt="Captura de tela do Spectra GBA">
 </p>
 
 <p align="center">
-  <img src="banner.png" width="98%">
+  <img src="banner.png" width="98%" alt="Spectra GBA">
 </p>
 
 ## Feito com
@@ -52,9 +53,12 @@ O Spectra GBA nasceu da vontade de ter um emulador simples de usar, com visual c
   <img src="https://github.com/Bielk880/Spectra-GBA/raw/main/linguagens.svg" alt="Linguagens usadas no Spectra GBA" width="720">
 </p>
 
+---
+
 ## Funções
 
-**Jogo**
+### Jogo
+
 - Modo Link: dois jogos rodando ao mesmo tempo no mesmo celular, ligados por um cabo virtual, para trocar e batalhar
 - Save states com miniatura, salvamento automático e "retomar de onde parou"
 - Save states também no Modo Link: salva os dois jogos juntos, até no meio de uma troca ou batalha
@@ -63,19 +67,22 @@ O Spectra GBA nasceu da vontade de ter um emulador simples de usar, com visual c
 - Cheats nos formatos GameShark, Action Replay e CodeBreaker
 - Conquistas do RetroAchievements
 
-**Controles**
+### Controles
+
 - Cada botão e cada atalho com posição e tamanho próprios, e a tela do jogo também pode ser movida e redimensionada
 - 7 estilos de botão, entre eles Vidro, Neon, Relevo 3D e Retrô, com cor ajustável
 - Direcional em setas, cruz clássica, joystick ou joystick RGB
 - Barra de atalhos que pode ser movida, redimensionada ou escondida
 - Suporte a controle Bluetooth, com mapeamento de botões
 
-**Visual**
+### Visual
+
 - Filtros em duas camadas, que podem ser combinados: um de tela (LCD, Scanlines, CRT, Suave, Desenho) e um de cores (Cores GBA, Cinza, Verde GB, Pocket, Sépia, Vívido, Conforto)
 - 12 fundos para a tela do jogo, além de cor sólida ou imagem da sua galeria
 - Temas de cores, cartões e menus pretos ou transparentes, e tela cheia ou ampliada no modo horizontal
 
-**Saves e biblioteca**
+### Saves e biblioteca
+
 - Saves .sav compatíveis com PKHeX, com opção de exportar e importar
 - Backup dos saves no Google Drive
 - Biblioteca com busca, capas e tempo de jogo
@@ -87,13 +94,17 @@ O Spectra GBA nasceu da vontade de ter um emulador simples de usar, com visual c
 - Android 7.0 ou superior
 - Funciona em celulares de 64 bits e de 32 bits.
 
+---
+
 ## Instalação
 
-1. Baixe o arquivo `.apk` pelos botões lá em cima (64 ou 32 bits). Na página da versão, o arquivo fica no fim, em **Assets**
-2. Abra o arquivo e permita a instalação, se o Android pedir
-3. No app, toque em **Sincronizar** para encontrar seus jogos ou em **Adicionar** para escolher um arquivo
+1. Baixe o arquivo `.apk` pelos botões lá em cima (64 ou 32 bits). Na página da versão, o arquivo fica no fim, em **Assets**.
+2. Abra o arquivo e permita a instalação, se o Android pedir.
+3. No app, toque em **Sincronizar** para encontrar seus jogos ou em **Adicionar** para escolher um arquivo.
 
 Para atualizar, é só instalar a versão nova por cima. Seus jogos, saves e configurações continuam. A partir da versão 2.6, o próprio app avisa quando houver atualização.
+
+---
 
 ## Perguntas frequentes
 
@@ -112,6 +123,8 @@ No menu da biblioteca, escolha Modo Link e selecione dois jogos. Os dois rodam j
 ## Encontrou um problema?
 
 Abra uma [Issue](https://github.com/Bielk880/Spectra-GBA/issues) contando o que aconteceu, o modelo do seu celular e o jogo. Sugestões também são bem-vindas.
+
+---
 
 ## Créditos
 
