@@ -23,9 +23,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Bielk880/Spectra-GBA/releases/latest"><img src="https://img.shields.io/badge/vers%C3%A3o-2.7.2-8b5cf6" alt="Versão atual"></a>
+  <a href="https://github.com/Bielk880/Spectra-GBA/releases/latest"><img src="selo-versao.svg" alt="Versão atual"></a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-22d3ee" alt="Android 7.0 ou superior">
-  <a href="https://github.com/Bielk880/Spectra-GBA/releases"><img src="https://img.shields.io/badge/downloads-100-ec4899" alt="Downloads"></a>
+  <a href="https://github.com/Bielk880/Spectra-GBA/releases"><img src="selo-downloads.svg" alt="Downloads"></a>
 </p>
 
 ## Sobre o projeto
