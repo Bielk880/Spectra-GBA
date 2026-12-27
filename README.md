@@ -23,9 +23,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/v/release/Bielk880/Spectra-GBA?label=vers%C3%A3o&color=8b5cf6" alt="Versão atual">
+  <a href="https://github.com/Bielk880/Spectra-GBA/releases/latest"><img src="https://img.shields.io/github/v/release/Bielk880/Spectra-GBA?label=versao&color=8b5cf6&cacheSeconds=3600" alt="Versão atual"></a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-22d3ee" alt="Android 7.0 ou superior">
-  <img src="https://img.shields.io/github/downloads/Bielk880/Spectra-GBA/total?label=downloads&color=ec4899" alt="Downloads">
+  <a href="https://github.com/Bielk880/Spectra-GBA/releases"><img src="https://img.shields.io/github/downloads/Bielk880/Spectra-GBA/total?label=downloads&color=ec4899&cacheSeconds=3600" alt="Downloads"></a>
 </p>
 
 ## Sobre o projeto
@@ -37,10 +37,10 @@ O Spectra GBA nasceu da vontade de ter um emulador simples de usar, com visual c
 ## Capturas de tela
 
 <p align="center">
-  <img src="print1.png" width="24%" alt="Captura de tela do Spectra GBA">
-  <img src="print2.png" width="24%" alt="Captura de tela do Spectra GBA">
-  <img src="print3.png" width="24%" alt="Captura de tela do Spectra GBA">
-  <img src="print4.png" width="24%" alt="Captura de tela do Spectra GBA">
+  <img src="print1.png" width="24%" alt="Biblioteca do Spectra GBA com favoritos, coleções e zerados">
+  <img src="print2.png" width="24%" alt="Jogo rodando no Spectra GBA com controles na tela">
+  <img src="print3.png" width="24%" alt="Configurações de controles do Spectra GBA">
+  <img src="print4.png" width="24%" alt="Filtros de tela do Spectra GBA">
 </p>
 
 <p align="center">
